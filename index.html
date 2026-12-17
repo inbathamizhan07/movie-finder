@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Finder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="top-header">
+        <div class="header-inner">
+            <div class="brand-wrap">
+                <h1>🎬 Movie Finder</h1>
+                <p>Search for your favorite movies</p>
+            </div>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="#heroSection">Home</a>
+                <a href="#trendingContainer">Trending</a>
+                <a href="#regionalSection">South Indian</a>
+                <a href="#watchlistContainer">Watchlist</a>
+            </nav>
+
+            <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open menu">
+                ☰
+            </button>
+
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                🌙 Dark
+            </button>
+        </div>
+    </header>
+
+
+    <main>
+   <section class="hero-section" id="heroSection">
+
+    <div class="hero-content">
+
+        <span class="hero-badge">
+            🔥 FEATURED MOVIE
+        </span>
+
+        <h2 id="heroTitle">
+            Discover Your
+            <span>Next Favorite Movie</span>
+        </h2>
+
+        <div class="hero-meta" id="heroMeta">
+            🎬 Movie Finder
+        </div>
+
+        <p id="heroDescription">
+            Search thousands of movies, discover hidden gems,
+            and build your personal watchlist.
+        </p>
+
+        <button
+            class="hero-btn"
+            id="heroDetailsBtn"
+        >
+            View Movie →
+        </button>
+        <div class="hero-navigation">
+
+    <button id="heroPrev" class="hero-arrow">
+        ←
+    </button>
+
+    <button id="heroNext" class="hero-arrow">
+        →
+    </button>
+    <div class="hero-dots" id="heroDots"></div>
+
+</div>
+
+    <div class="related-movies" id="relatedMovies" aria-live="polite"></div>
+
+    </div>
+
+</section>
+<!-- TRENDING MOVIES -->
+
+<section class="trending-section">
+
+    <div class="section-title">
+        <div>
+            <span class="section-label">DISCOVER</span>
+            <h2>🔥 Trending Movies</h2>
+        </div>
+
+        <span class="trending-note">
+            Popular right now
+        </span>
+    </div>
+
+    <div id="trendingContainer"></div>
+
+</section>
+
+<section class="language-trending" aria-label="Trending movie languages">
+    <div class="section-title compact-title">
+        <div>
+            <span class="section-label">NOW TRENDING</span>
+            <h2>🎧 Most Loved Languages</h2>
+        </div>
+    </div>
+
+    <div class="language-row">
+        <div class="language-pill"><span>🎬</span> Hindi</div>
+        <div class="language-pill"><span>🎞️</span> Tamil</div>
+        <div class="language-pill"><span>🎥</span> Malayalam</div>
+        <div class="language-pill"><span>🎶</span> Kannada</div>
+        <div class="language-pill"><span>🎼</span> Telugu</div>
+    </div>
+</section>
+
+<section class="south-banner-slider" aria-label="Banner slider for regional movie languages">
+    <div class="south-banner active" data-banner="south">
+        <div class="south-banner-content">
+            <span class="hero-badge">SOUTH INDIAN CINEMA</span>
+            <h2>Discover the magic of Malayalam, Kannada and Telugu movies</h2>
+            <p>From emotionally rich storytelling to action-packed blockbusters, South Indian cinema brings unforgettable performances and larger-than-life moments.</p>
+            <a href="#regionalSection" class="south-banner-btn">Explore Now</a>
+        </div>
+    </div>
+
+    <div class="south-banner" data-banner="tamil-hindi">
+        <div class="south-banner-content">
+            <span class="hero-badge">BOLLYWOOD & TAMIL</span>
+            <h2>Find your next favorite from Hindi and Tamil cinema</h2>
+            <p>Whether you love high-energy action or heartfelt drama, these language hubs bring some of the most loved stories to the screen.</p>
+            <a href="#regionalSection" class="south-banner-btn">Browse More</a>
+        </div>
+    </div>
+</section>
+
+<section id="regionalSection" class="regional-section" aria-label="Regional movie spotlight">
+    <div class="section-title">
+        <div>
+            <span class="section-label">LANGUAGE SPOTLIGHT</span>
+            <h2>🎭 Regional Favorites</h2>
+        </div>
+        <span class="trending-note">Hindi, Tamil, Malayalam, Kannada & Telugu</span>
+    </div>
+
+    <div class="regional-grid">
+        <article class="regional-card" data-industry="hindi">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80" alt="3 Idiots movie poster" class="regional-poster" data-poster-title="3 Idiots" loading="lazy" />
+            <div class="regional-head">
+                <span class="regional-icon">🎬</span>
+                <span class="regional-tag">Hindi</span>
+            </div>
+            <h3>3 Idiots • Dangal • PK</h3>
+            <p>Heartfelt stories, cultural impact, and blockbuster entertainment from Bollywood.</p>
+            <button class="regional-btn" data-industry="bollywood">Explore Hindi</button>
+        </article>
+
+        <article class="regional-card" data-industry="tamil">
+            <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=700&q=80" alt="Vikram movie poster" class="regional-poster" data-poster-title="Vikram" loading="lazy" />
+            <div class="regional-head">
+                <span class="regional-icon">🎞️</span>
+                <span class="regional-tag">Tamil</span>
+            </div>
+            <h3>Vikram • Kaithi • Master</h3>
+            <p>Energetic action, strong performances, and stylish storytelling from Kollywood.</p>
+            <button class="regional-btn" data-industry="kollywood">Explore Tamil</button>
+        </article>
+
+        <article class="regional-card" data-industry="malayalam">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="Premam movie poster" class="regional-poster" data-poster-title="Premam" loading="lazy" />
+            <div class="regional-head">
+                <span class="regional-icon">🎥</span>
+                <span class="regional-tag">Malayalam</span>
+            </div>
+            <h3>Premam • Drishyam • Lucifer</h3>
+            <p>Rich stories, emotional depth, and unforgettable performances from the heart of Kerala.</p>
+            <button class="regional-btn" data-industry="malayalam">Explore Malayalam</button>
+        </article>
+
+        <article class="regional-card" data-industry="kannada">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Kantara movie poster" class="regional-poster" data-poster-title="Kantara" loading="lazy" />
+            <div class="regional-head">
+                <span class="regional-icon">🎶</span>
+                <span class="regional-tag">Kannada</span>
+            </div>
+            <h3>Kantara • Mungaru Male • Dia</h3>
+            <p>Powerful cinema with strong culture, thrilling action, and memorable music.</p>
+            <button class="regional-btn" data-industry="kannada">Explore Kannada</button>
+        </article>
+
+        <article class="regional-card" data-industry="telugu">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=80" alt="RRR movie poster" class="regional-poster" data-poster-title="RRR" loading="lazy" />
+            <div class="regional-head">
+                <span class="regional-icon">🎼</span>
+                <span class="regional-tag">Telugu</span>
+            </div>
+            <h3>RRR • Baahubali • Pushpa</h3>
+            <p>Epic scale, mass energy, and blockbuster storytelling from Telugu cinema.</p>
+            <button class="regional-btn" data-industry="telugu">Explore Telugu</button>
+        </article>
+    </div>
+</section>
+
+<section class="genre-section" aria-label="Popular movie genres">
+    <div class="section-title compact-title">
+        <div>
+            <span class="section-label">POPULAR GENRES</span>
+            <h2>🎬 Browse by Mood</h2>
+        </div>
+    </div>
+
+    <div class="genre-grid">
+        <article class="genre-card genre-action">
+            <div class="genre-icon">🔥</div>
+            <h3>Action</h3>
+            <p>Fast-paced thrillers, blockbuster fights, and hero moments.</p>
+        </article>
+
+        <article class="genre-card genre-drama">
+            <div class="genre-icon">🎭</div>
+            <h3>Drama</h3>
+            <p>Stories that stay with you long after the credits roll.</p>
+        </article>
+
+        <article class="genre-card genre-romance">
+            <div class="genre-icon">💖</div>
+            <h3>Romance</h3>
+            <p>Feel-good love stories, tender moments, and emotional depth.</p>
+        </article>
+    </div>
+</section>
+
+        <!-- SEARCH SECTION -->
+    <div class="search-box">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search movies..."
+    >
+
+    <div class="filter-box">
+
+        <button
+            id="filterBtn"
+            onclick="toggleFilter()"
+            aria-expanded="false"
+            aria-controls="typeFilter industryFilter sortFilter"
+        >
+            ⚙️ Filter
+        </button>
+
+        <select id="typeFilter">
+
+            <option value="">All</option>
+            <option value="movie">Movies</option>
+            <option value="series">Series</option>
+            <option value="episode">Episodes</option>
+              </select>
+
+                        <select id="industryFilter" aria-label="Filter by Indian film industry">
+                                <option value="">All Industries</option>
+                                <option value="bollywood">Bollywood (Hindi)</option>
+                                <option value="kollywood">Kollywood (Tamil)</option>
+                                <option value="malayalam">Malayalam</option>
+                                <option value="kannada">Kannada</option>
+                                <option value="telugu">Telugu</option>
+                        </select>
+
+            <select id="sortFilter">
+    <option value="">Sort By</option>
+    <option value="title">Title A-Z</option>
+    <option value="year-new">Year: Newest</option>
+    <option value="year-old">Year: Oldest</option>
+
+        </select>
+
+    </div>
+
+    <button id="searchBtn">
+        Search 🔍
+    </button>
+
+</div>
+        <!-- MOVIE RESULTS -->
+
+        <section id="movieContainer"></section>
+        <!-- MOVIE DETAILS -->
+<section id="movieDetails" class="movie-details"></section>
+
+
+        <!-- WATCHLIST -->
+
+        <section class="watchlist-section">
+
+       <div class="section-header">
+
+    <div>
+        <h2>
+            ❤️ My Watchlist
+            <span id="watchlistCount">0</span>
+        </h2>
+
+        <input
+            type="text"
+            id="watchlistSearch"
+            placeholder="Search your watchlist..."
+        >
+    </div>
+
+    <button id="clearWatchlist">
+        Clear All
+    </button>
+
+</div>
+
+
+            <div id="watchlistContainer"></div>
+
+        </section>
+
+    </main>
+    <button id="backToTop" title="Back to Top">
+    ↑
+</button>
+
+
+    <script src="script.js"></script>
+    <!-- MOVIE DETAILS MODAL -->
+<div id="movieModal" class="movie-modal">
+    <div class="movie-modal-content">
+
+        <button class="close-modal" onclick="closeMovieModal()">×</button>
+
+        <div id="movieModalDetails"></div>
+
+    </div>
+</div>
+
+</body>
+
+</html>
